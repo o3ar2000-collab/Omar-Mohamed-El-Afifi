@@ -1,0 +1,1 @@
+﻿"use client"; export function ChemistryLoader({ label = "جاري التحميل..." }: { label?: string; size?: "sm" | "md" | "lg"; className?: string }) { return <div dir="rtl" role="status" className="py-2 text-xs font-bold text-amber-300">{label}</div>; } export default ChemistryLoader;
